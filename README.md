@@ -31,3 +31,6 @@ In this project, PyTest is used to test the project. PyTest is a common Python t
 PyTest is less boilerplate than the built-in unittest framework, and has more powerful capabilities of fixtures, parameterized testing, and more comprehensive error reporting.
 
 Although unittest is included in the Python standard library and it is based on the classic object oriented model, however, PyTest is more malleable and is commonly employed in the current Python development.
+
+## Author
+Chanaka
