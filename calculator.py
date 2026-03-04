@@ -1,3 +1,4 @@
+# Simple calculator implementation
 class Calculator:
 
     def add(self, a, b):
